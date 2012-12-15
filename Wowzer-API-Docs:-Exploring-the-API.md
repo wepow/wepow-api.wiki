@@ -43,7 +43,7 @@ A linked relation will always point to the **full, current representation** of a
 
 An embedded relations should always be considered a **partial representation** of a resource. Not all attributes may be included, and the representation might not be up-to-date. An embedded relation will always have a `self` link relation.
 
-## Pulling it Together
+## Putting it Together
 
 When looking for a relation, the process is as follows:
 
