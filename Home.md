@@ -1,4 +1,5 @@
-**Important Notice**
+.
+# Important Notice
 
 **Anything that is not documented here, such as the "_forms" properties, is considered deprecated and will be removed from the API soon.**
 
