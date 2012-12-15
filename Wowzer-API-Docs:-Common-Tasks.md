@@ -1,0 +1,35 @@
+The following tasks are written from the perspective of a user driving the [HAL Browser Client](#link-to-hal-browser-doc-entry) manually. When building a client, one must decide which features are implemented and how to best translate these steps programmatically. As such, this is not a comprehensive list; it is intended as a way to become familiar with the API.
+
+# Retrieving a candidate's applications
+
+Coming soon.
+
+# Resetting an application
+
+Coming soon.
+
+# Viewing a candidate's application
+
+In order to see a candidate's application, you must first navigate to the appropriate application. There are several ways to go about this:
+
+* If you know the ID of the application, look for the [wowzer:application](#) templated relation.
+* If you know the ID of the candidate, look for the [wowzer:candidate](#) templated relation. From there, follow the [wowzer:applications](#) relation and find the desired [wowzer:application](#).
+* If you know the ID of the interview, look for the [wowzer:interviews](#) relation. Afterwards, find the corresponding interview. From there, follow the [wowzer:applications](#) relation and find the desired [wowzer:application](#).
+
+Once you are at the desired [wowzer:application](#), simply follow the relation [wowzer:application:iframe](#), which can be opened as an iframe or as a stand-alone page.
+
+# Sending an application
+
+To send an application to a candidate, you must first navigate to the desired [wowzer:interview](#). From there, the [wowzer:applications](#) relation will be available. To create (and send) a new one, POST to it with the following information:
+
+```
+candidate : [ { email : 'candidate@email.com' }, { first_name : 'John' }, { last_name : 'Doe' } ]
+```
+
+This will create a [wowzer:application](#) for the [wowzer:candidate](#) that is associated with the given email. If the [wowzer:candidate](#) does not already exist, it will be created with the provided name information.
+
+While the name information is optional, we strongly encourage sending it, as it makes searching for candidates easier and more convenient.
+
+# Receiving notifications
+
+Coming soon.
