@@ -1,1 +1,37 @@
-Welcome to the wowzer-api wiki!
+[Basic Concepts](https://github.com/wowzerinc/wowzer-app/wiki/Wowzer-API-Docs:-Basic-Concepts)
+- REST API
+- Hypertext (RMM Level 3)
+- HAL Media Type
+
+[Exploring the API](https://github.com/wowzerinc/wowzer-app/wiki/Wowzer-API-Docs:-Exploring-the-API)
+- Authentication
+- Getting an API key
+- HAL Browser
+- Relations Diagram
+- Linked vs Embedded Relations
+
+[Common Tasks](https://github.com/wowzerinc/wowzer-app/wiki/Wowzer-API-Docs:-Common-Tasks)
+- Retrieving a candidate's applications
+- Resetting an application
+- Viewing a candidate's application
+- Sending an application
+- Receiving notifications
+
+Relations
+- [Standard Relations](https://github.com/wowzerinc/wowzer-app/wiki/Wowzer-API-Docs:-Standard-Relations)
+- wowzer:interview
+- wowzer:interviews
+- wowzer:candidate
+- wowzer:application
+- wowzer:application:status
+- wowzer:application:invitation
+- wowzer:application:iframe
+- wowzer:applications
+- wowzer:applications:status
+- wowzer:applications:invitation
+- [wowzer:notification](https://github.com/wowzerinc/wowzer-app/wiki/Wowzer-API-Docs:-wowzer:notification)
+- [wowzer:notifications](https://github.com/wowzerinc/wowzer-app/wiki/Wowzer-API-Docs:-wowzer:notifications)
+
+Developer Resources
+- Libraries
+- Debugging
