@@ -29,7 +29,7 @@ All Wowzer environments have a HAL Browser set-up in order to aid development an
 
 # Relations Diagram
 
-A diagram of all the Wowzer-specific relations, and how they interact with each other, can be [found here](#). For the complete documentation of a specific relation, please refer to the [Relations](#) section.
+A diagram of all the Wowzer-specific relations, and how they interact with each other, can be [found here](https://www.dropbox.com/s/no3d0ybg2wk7j45/relations%20diagram.png). For the complete documentation of a specific relation, please refer to the [Relations](#) section.
 
 # Linked vs Embedded Relations
 
