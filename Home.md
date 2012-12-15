@@ -1,3 +1,7 @@
+**Important Notice**
+
+**Anything that is not documented here, such as the "_forms" properties, is considered deprecated and will be removed from the API soon.**
+
 [Basic Concepts](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Basic-Concepts)
 - REST API
 - Hypertext (RMM Level 3)
