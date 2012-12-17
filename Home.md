@@ -27,7 +27,7 @@ Relations
 - wowzer:interview
 - wowzer:interviews
 - wowzer:candidate
-- wowzer:application
+- [wowzer:application](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application)
 - wowzer:application:status
 - wowzer:application:invitation
 - wowzer:application:iframe
