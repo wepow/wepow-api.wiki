@@ -49,7 +49,7 @@ An application resource is an individual response to an interview from a specifi
   </tbody>
 </table>
 
-## Links
+## Links / Embedded Resources
 
 <table>
   <thead>
