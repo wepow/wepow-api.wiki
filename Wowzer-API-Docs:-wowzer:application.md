@@ -117,3 +117,16 @@ An application resource is an individual response to an interview from a specifi
 ```
 
 ## Actions
+
+### GET
+
+#### Responses
+
+* 200: The resource representation is returned.
+
+### DELETE
+
+#### Responses
+
+* 204: The resource has been deleted.
+* 422: The resource deletion failed.
