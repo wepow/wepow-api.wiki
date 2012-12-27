@@ -70,42 +70,6 @@ An application resource is an individual response to an interview from a specifi
 ## Example
 
 ```
-{
-  "id": "50cbad05a8326c0358000007",
-  "callback_url": "http://sample.url/endpoint",
-  "target": "application_status",
-  "active": true,
-   
-  "_links": {
-    "self": { 
-      "href": "/hypermedia/notifications/50cbad05a8326c0358000007"
-    }
-  }
-}
 ```
 
 ## Actions
-
-### GET
-
-#### Responses
-
-* 200: The resource representation is returned.
-
-### PUT
-
-#### Request
-
-The desired updated values for the resource properties.
-
-#### Responses
-
-* 204: The resource has been updated.
-* 422: The input was invalid.
-
-### DELETE
-
-#### Responses
-
-* 204: The resource has been deleted.
-* 422: The resource deletion failed.
