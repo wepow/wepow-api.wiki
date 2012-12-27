@@ -1,4 +1,4 @@
-The following is a list of the possible data types used by the Wowzer API.
+.
 
 ## JSON Data Types
 
