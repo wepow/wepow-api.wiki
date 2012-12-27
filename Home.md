@@ -40,6 +40,5 @@ Relations
 
 [Developer Resources](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Developer-Resources)
 - Client Checklist
-- Rate Limiting
 - Libraries
 - Debugging
