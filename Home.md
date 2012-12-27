@@ -39,5 +39,6 @@ Relations
 - [wowzer:notifications](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notifications)
 
 Developer Resources
+- Client Considerations
 - Libraries
 - Debugging
