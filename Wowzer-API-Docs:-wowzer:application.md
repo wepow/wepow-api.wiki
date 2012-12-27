@@ -76,6 +76,7 @@ An application resource is an individual response to an interview from a specifi
   "date_completed": "2012-05-24T17:53:17+00:00",
   "evaluation_status": "pending",
   "status": "completed",
+
   "_links": {
     "self": {
       "href": "/hypermedia/applications/4fbe6fe6a8326c0de7000003"
