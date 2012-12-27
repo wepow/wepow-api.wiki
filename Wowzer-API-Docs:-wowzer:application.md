@@ -98,9 +98,8 @@ An application resource is an individual response to an interview from a specifi
 {
   "id": "4fbe6fe6a8326c0de7000003",
   "date_sent": "2012-05-24T17:29:13+00:00",
-  "date_completed": "2012-05-24T17:53:17+00:00",
   "evaluation_status": "pending",
-  "status": "completed",
+  "status": "in_progress",
 
   "_links": {
     "self": {
