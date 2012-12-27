@@ -56,7 +56,7 @@ The currently supported notification is `application_status`, which will send th
   </tbody>
 </table>
 
-## Links
+## Links / Embedded Resources
 
 <table>
   <thead>
