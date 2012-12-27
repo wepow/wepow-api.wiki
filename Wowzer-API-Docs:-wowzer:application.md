@@ -35,15 +35,15 @@ An application resource is an individual response to an interview from a specifi
     </tr>
 
     <tr>
-      <td>evaluation_status</td>
-      <td>String</td>
-      <td>The status of the application's evaluation — supported values: [approved, pending, dismissed]</td>
-    </tr>
-
-    <tr>
       <td>status</td>
       <td>String</td>
       <td>The status of the application — supported values: [new, sent, in_progress, completed, expired]</td>
+    </tr>
+
+    <tr>
+      <td>evaluation_status</td>
+      <td>String</td>
+      <td>The status of the application's evaluation — supported values: [approved, pending, dismissed]</td>
     </tr>
 
   </tbody>
