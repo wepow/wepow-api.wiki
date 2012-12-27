@@ -75,7 +75,18 @@ An application resource is an individual response to an interview from a specifi
   "date_sent": "2012-05-24T17:29:13+00:00",
   "date_completed": "2012-05-24T17:53:17+00:00",
   "evaluation_status": "pending",
-  "status": "completed"
+  "status": "completed",
+  "_links": {
+    "self": {
+      "href": "/hypermedia/applications/4fbe6fe6a8326c0de7000003"
+    },
+    "wowzer:interview": {
+      "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049"
+    },
+    "wowzer:candidate": {
+      "href": "/hypermedia/candidates/4fbe6fe6a8326c0de7000001"
+    }
+  }
 }
 ```
 
