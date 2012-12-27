@@ -23,6 +23,7 @@
 - Receiving notifications
 
 Relations
+- [Data Types](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Data-Types)
 - [Standard Relations](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Standard-Relations)
 - wowzer:interview
 - wowzer:interviews
