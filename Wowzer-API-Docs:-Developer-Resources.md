@@ -7,7 +7,7 @@ Here are the common problems found when developing a client. Making sure that th
 * Not specifying the Accept header: The correct media type is `application/hal+json`. It is the only currently supported media type, but failure to specify it may cause the incorrect media type to be returned in the future.
 * Not distinguishing between relative and absolute URIs: Relative URIs point to the **root** URL of the service, while absolute URIs should be followed as given.
 * Not looking for a relation in both the `_links` and `_embedded` properties: Relations can be present as either a partial representation (embedded) or as a URI (link). How it is presented may change between requests, as the server decides which is more efficient.
-* Not following the proxy pattern: Partial representations (embedded) by design do not contain every property / link that a resource might have. Until the full representation is retrieved, no property can be considered `nil`.
+* Not following the proxy pattern: Partial representations (embedded) do not contain every property / link that a resource might have, by design. Until the full representation is retrieved, no property / link can be considered `nil`.
 
 The following problems will not break the client, but they can cause a degraded communication.
 
