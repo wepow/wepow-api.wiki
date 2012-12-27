@@ -38,7 +38,7 @@ Relations
 - [wowzer:notification](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notification)
 - [wowzer:notifications](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notifications)
 
-Developer Resources
+[Developer Resources](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Developer-Resources)
 - Client Checklist
 - Rate Limiting
 - Libraries
