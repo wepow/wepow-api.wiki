@@ -15,5 +15,5 @@ All the data types described by the [JSON RFC](http://www.ietf.org/rfc/rfc4627.t
 
 Where the previous data types are not sufficient, other standards are used to fill the gaps:
 
-* Date: A string containing an [ISO 8601](dotat.at/tmp/ISO_8601-2004_E.pdf) date.
-* DateTime: A string containing an [ISO 8601](dotat.at/tmp/ISO_8601-2004_E.pdf) date + time.
+* Date: A string containing an [ISO 8601](http://dotat.at/tmp/ISO_8601-2004_E.pdf) date.
+* DateTime: A string containing an [ISO 8601](http://dotat.at/tmp/ISO_8601-2004_E.pdf) date + time.
