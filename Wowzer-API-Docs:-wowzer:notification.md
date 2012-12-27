@@ -27,7 +27,7 @@ The currently supported notification is `application_status`, which will send th
     <tr>
       <td>target</td>
       <td>String</td>
-      <td>Required -- The target of the callback - supported values: [application_status]</td>
+      <td>Required -- The target of the callback — supported values: [application_status]</td>
     </tr>
 
     <tr>
