@@ -1,0 +1,21 @@
+.
+
+## Common Pitfalls
+
+Here are the common problems found when developing a client. Making sure that they are handled properly will ensure that changes in the server will not break the client.
+
+* Not specifying the Accept header: The correct media type is `application/hal+json`. It is the only currently supported media type, but failure to specify it may cause the incorrect media type to be returned in the future.
+* Not distinguishing between relative and absolute URIs: Relative URIs point to the **root** URL of the service, while absolute URIs should be followed as-is.
+* Not looking for a relation in both the `_links` and `_embedded` properties: Relations can be present as either a partial representation (embedded) or as a URI (link). How it is presented may change between requests, as the server decides which is more efficient.
+
+The following problems will not break the client, but they can cause a degraded communication.
+
+* Not making use of caching: Although the API's paths are short, constantly traversing the API can result in many unnecessary requests. Following the server's caching headers can significantly cut down the number of requests and speed the client in some cases.
+
+## Libraries
+
+Comming soon.
+
+## Debugging
+
+Comming soon.
