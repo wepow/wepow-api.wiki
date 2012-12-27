@@ -13,6 +13,7 @@ All the data types described by the [JSON RFC](http://www.ietf.org/rfc/rfc4627.t
 
 ## Special Data Types
 
-Where the previous data types are not sufficient, other standards are used to fill the gaps.
+Where the previous data types are not sufficient, other standards are used to fill the gaps:
 
 * DateTime: A string containing an ISO 8601 date + time.
+* Date: A string containing an ISO 8601 date.
