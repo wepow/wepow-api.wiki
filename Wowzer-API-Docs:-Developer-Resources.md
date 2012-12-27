@@ -9,7 +9,7 @@ Here are the common problems found when developing a client. Making sure that th
 * Not looking for a relation in both the `_links` and `_embedded` properties: Relations can be present as either a partial representation (embedded) or as a URI (link). How it is presented may change between requests, as the server decides which is more efficient.
 * Not following the proxy pattern: Partial representations (embedded) do not contain every property / link that a resource might have, by design. Until the full representation is retrieved, no property / link can be considered `nil`.
 
-The following problems will not break the client, but they can cause a degraded communication.
+The following problems will not break the client, but they can cause degraded communication.
 
 * Not making use of caching: Although the API's paths are short, constantly traversing the API can result in many unnecessary requests. Following the server's caching headers can significantly cut down the number of requests and speed the client in some cases.
 
