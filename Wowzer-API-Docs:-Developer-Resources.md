@@ -12,6 +12,7 @@ Here are the common problems found when developing a client. Making sure that th
 The following problems will not break the client, but they can cause degraded communication.
 
 * Not making use of caching: Although the API's paths are short, constantly traversing the API can result in many unnecessary requests. Following the server's caching headers can significantly cut down the number of requests and speed the client in some cases.
+* Not making proper use of pagination: Whenever possible, let the server decide the default pagination parameters and follow the pagination relations for more items. If the pagination parameters need to be specified, avoid using big numbers (+100) as this will impact performance.
 
 ## Libraries
 
