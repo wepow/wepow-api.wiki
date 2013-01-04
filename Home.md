@@ -32,7 +32,7 @@ Relations
 - wowzer:application:status
 - wowzer:application:invitation
 - wowzer:application:iframe
-- [wowzer:applications](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notifications)
+- [wowzer:applications](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:applications)
 - wowzer:applications:status
 - wowzer:applications:invitation
 - [wowzer:notification](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notification)
