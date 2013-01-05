@@ -23,7 +23,7 @@ Once you are at the desired [wowzer:application](#), simply follow the relation 
 To send an application to a candidate, you must first navigate to the desired [wowzer:interview](#). From there, the [wowzer:applications](#) relation will be available. To create (and send) a new one, POST to it with the following information:
 
 ```
-candidate : [ { email : 'candidate@email.com' }, { first_name : 'John' }, { last_name : 'Doe' } ]
+candidate : { email : 'candidate@email.com', first_name : 'John', last_name : 'Doe' }
 ```
 
 This will create a [wowzer:application](#) for the [wowzer:candidate](#) that is associated with the given email. If the [wowzer:candidate](#) does not already exist, it will be created with the provided name information.
