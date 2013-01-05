@@ -95,10 +95,10 @@ Collection resource consisting of [wowzer:application](#) resources.
 
 A new [wowzer:application](#) can be created by sending the following params:
 
-candidate : The candidate object that will be associated to the new application.
-**candidate[email]** : The email of the candidate.
-candidate[first_name] : The first name of the candidate (or equivalent).
-candidate[last_name] : The last name of the candidate (or equivalent).
+* candidate : The candidate object that will be associated to the new application.
+* **candidate[email]** : The email of the candidate.
+* candidate[first_name] : The first name of the candidate (or equivalent).
+* candidate[last_name] : The last name of the candidate (or equivalent).
 
 Only the email is required, although it is strongly recommended to include everything, as this will aid in searching and improve the recruiter's experience. If the candidate already exists, the new application will be sent to him / her. Otherwise, a new candidate will be created and the new application will be sent to him / her.
 
