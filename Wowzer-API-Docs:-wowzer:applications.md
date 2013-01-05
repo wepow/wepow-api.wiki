@@ -110,5 +110,5 @@ candidate : { email : 'candidate@email.com', first_name : 'John', last_name : 'D
 
 #### Responses
 
-* 200: The resource has been created and is returned.
+* 200: The new resource representation is returned.
 * 422: The input was invalid.
