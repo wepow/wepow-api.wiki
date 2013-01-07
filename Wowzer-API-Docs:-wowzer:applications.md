@@ -52,12 +52,12 @@ Collection resource consisting of [wowzer:application](#) resources.
 
     <tr>
       <td><a href='#'>wowzer:applications:status</a></td>
-      <td>The status resource of several applications</td>
+      <td>Templated -- The status resource of several applications</td>
     </tr>
 
     <tr>
       <td><a href='#'>wowzer:applications:invitation</a></td>
-      <td>The candidate invitation resource of several applications</td>
+      <td>Templated -- The candidate invitation resource of several applications</td>
     </tr>
   </tbody>
 </table>
