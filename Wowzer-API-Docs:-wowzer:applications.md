@@ -52,7 +52,7 @@ Collection resource consisting of [wowzer:application](#) resources.
 
     <tr>
       <td><a href='#'>wowzer:applications:status</a></td>
-      <td>The status resource of several applications/td>
+      <td>The status resource of several applications</td>
     </tr>
 
     <tr>
