@@ -44,6 +44,21 @@ Collection resource consisting of [wowzer:application](#) resources.
       <td><a href='#'>wowzer:application</a></td>
       <td>An array of application representations</td>
     </tr>
+
+    <tr>
+      <td><a href='#'>wowzer:application</a></td>
+      <td>Templated -- A link to a specific application</td>
+    </tr>
+
+    <tr>
+      <td><a href='#'>wowzer:applications:status</a></td>
+      <td>The status resource of several applications/td>
+    </tr>
+
+    <tr>
+      <td><a href='#'>wowzer:applications:invitation</a></td>
+      <td>The candidate invitation resource of several applications</td>
+    </tr>
   </tbody>
 </table>
 
