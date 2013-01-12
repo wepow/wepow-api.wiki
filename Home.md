@@ -25,7 +25,7 @@
 Relations
 - [Data Types](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Data-Types)
 - [Standard Relations](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Standard-Relations)
-- Pagination
+- Pagination Support
 - wowzer:interview
 - wowzer:interviews
 - wowzer:candidate
