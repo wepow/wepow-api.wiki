@@ -16,7 +16,7 @@ The following problems will not break the client, but they can cause degraded co
 
 ## Libraries
 
-Feel free to use any of the following libraries, which cover most of the mayor languages.
+Feel free to use any of the following libraries, which cover most of the major languages.
 
 * [HAL Libraries](http://stateless.co/hal_specification.html)
 * [URI Templates](http://code.google.com/p/uri-templates/wiki/Implementations)
