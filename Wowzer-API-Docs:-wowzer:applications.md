@@ -96,11 +96,11 @@ Collection resource consisting of [wowzer:application](#) resources.
     },
     "wowzer:applications:status": {
       "templated": true,
-      "href": "/hypermedia/applications/reset{/ids}"
+      "href": "/hypermedia/applications/{ids}/reset"
     },
     "wowzer:applications:invitation": {
       "templated": true,
-      "href": "/hypermedia/applications/resend{/ids}"
+      "href": "/hypermedia/applications/{ids}/resend"
     }
   }
 }
