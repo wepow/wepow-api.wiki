@@ -27,9 +27,11 @@ Template:
   "href": "/hypermedia/applications/{ids}/reset"
 }
 
-Substitution (for ids : [1,2,3]):
+Example Substitution:
 /hypermedia/applications/1,2,3/reset
 ```
+
+The above URL would reference the applications with ids 1, 2 and 3.
 
 #### Responses
 
