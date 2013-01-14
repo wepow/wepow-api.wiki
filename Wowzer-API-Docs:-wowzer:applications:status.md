@@ -2,7 +2,7 @@
 
 # wowzer:applications:status
 
-The representation of several application's statuses. Use this resource to modify the [wowzer:application:status](#) of several applications at the same time.
+The representation of several applications' statuses. Use this resource to modify the [wowzer:application:status](#) of several applications at the same time.
 
 ## Actions
 
