@@ -82,7 +82,7 @@ An application resource is an individual response to an interview from a specifi
 
     <tr>
       <td><a href='#'>wowzer:application:status</a></td>
-      <td>The status representation of the application</td>
+      <td>The status representation of the application - only available if the status can be modified</td>
     </tr>
 
     <tr>
