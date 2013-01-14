@@ -20,5 +20,5 @@ Currently the only transition possible is to `new` status when the application c
 
 #### Responses
 
-* 204: The status has been updated.
+* 204: The status update has been attempted.
 * 422: The requested status transition is invalid.
