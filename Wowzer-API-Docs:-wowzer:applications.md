@@ -91,8 +91,12 @@ Collection resource consisting of [wowzer:application](#) resources.
   },
   
   "_links" : {
-    "self" : { 
-      "href" : "/applications"
+    "self": {
+      "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049/applications"
+    },
+    "wowzer:application": {
+      "templated": true,
+      "href": "/hypermedia/applications{/id}"
     },
     "wowzer:applications:status": {
       "templated": true,
