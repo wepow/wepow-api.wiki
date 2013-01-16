@@ -27,7 +27,7 @@ Relations
 - [Standard Relations](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Standard-Relations)
 - Pagination Support
 - [wowzer:interview](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:interview)
-- wowzer:interviews
+- [wowzer:interviews](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:interviews)
 - wowzer:candidate
 - [wowzer:application](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application)
 - [wowzer:application:status](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application:status)
