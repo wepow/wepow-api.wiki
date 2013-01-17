@@ -34,7 +34,7 @@ Relations
 - [wowzer:application:invitation](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application:invitation)
 - [wowzer:application:iframe](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application:iframe)
 - [wowzer:applications](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:applications)
-- wowzer:applications:bulk
+- [wowzer:applications:bulk]((https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:applications:bulk)
 - [wowzer:applications:status](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:applications:status)
 - [wowzer:applications:invitation](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:applications:invitation)
 - [wowzer:notification](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notification)
