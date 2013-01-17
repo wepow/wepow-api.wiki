@@ -1,0 +1,33 @@
+.
+
+# wowzer:applications:bulk
+
+Resource where several [wowzer:application](#) resources can be created in a single request.
+
+## Actions
+
+### POST
+
+#### Request
+
+The following params must be sent:
+
+* candidates : An object containing an array of candidate objects (i.e. new application data objects).
+
+Refer to the [wowzer:applications](#) resource for the necessary params for a new application.
+
+For convenience, each of the applications that wishes to be created can be sent as a hash or as a hash with the `candidate` key.
+
+Sample request:
+
+```
+The following requests are equivalent.
+
+candidates : [ { candidate : { email : 'candidate@email.com', first_name : 'John', last_name : 'Doe' } } ]
+candidates : [ { email : 'candidate@email.com', first_name : 'John', last_name : 'Doe' } ]
+```
+
+#### Responses
+
+* 204: The applications were received and creation has been attempted.
+* 422: The interview is not accepting new applications.
