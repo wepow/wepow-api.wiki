@@ -73,7 +73,7 @@ An interview resource internally holds all the information required to conduct a
 
     <tr>
       <td><a href='#'>wowzer:applications</a></td>
-      <td>The applications that this interview has</td>
+      <td>The applications that are linked to this interview</td>
     </tr>
 
     <tr>
