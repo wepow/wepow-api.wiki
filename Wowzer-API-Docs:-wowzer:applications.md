@@ -41,6 +41,11 @@ Collection resource consisting of [wowzer:application](#) resources.
     </tr>
 
     <tr>
+      <td><a href='#'>wowzer:interview</a></td>
+      <td>The interview that these applications belongs to</td>
+    </tr>
+
+    <tr>
       <td><a href='#'>wowzer:application</a></td>
       <td>An array of application representations</td>
     </tr>
