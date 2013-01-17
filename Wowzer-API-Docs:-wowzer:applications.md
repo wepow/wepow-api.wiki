@@ -140,4 +140,4 @@ candidate : { email : 'candidate@email.com', first_name : 'John', last_name : 'D
 #### Responses
 
 * 200: The new resource representation is returned.
-* 422: The input was invalid.
+* 422: The input was invalid or the interview is not accepting new applications.
