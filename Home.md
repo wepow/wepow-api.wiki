@@ -1,28 +1,23 @@
-.
-# Important Notice
-
-**Anything that is not documented here, such as the "_forms" properties, is considered deprecated and will be removed from the API soon.**
-
-[Basic Concepts](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Basic-Concepts)
+## [Basic Concepts](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Basic-Concepts)
 - REST API
 - Hypertext (RMM Level 3)
 - HAL Media Type
 
-[Exploring the API](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Exploring-the-API)
+## [Exploring the API](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Exploring-the-API)
 - Authentication
 - Getting an API key
 - HAL Browser
 - Relations Diagram
 - Linked vs Embedded Relations
 
-[Common Tasks](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Common-Tasks)
+## [Common Tasks](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Common-Tasks)
 - Retrieving a candidate's applications
 - Resetting an application
 - Viewing a candidate's application
 - Sending an application
 - Receiving notifications
 
-Relations
+## Relations
 - [Data Types](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Data-Types)
 - [Standard Relations](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Standard-Relations)
 - Pagination Support
@@ -40,7 +35,7 @@ Relations
 - [wowzer:notification](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notification)
 - [wowzer:notifications](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:notifications)
 
-[Developer Resources](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Developer-Resources)
+## [Developer Resources](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-Developer-Resources)
 - Common Pitfalls
 - Libraries
 - Debugging
