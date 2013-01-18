@@ -1,5 +1,3 @@
-.
-
 # wowzer:candidate
 
 A candidate resource has the basic personal information of the candidate, along with all the applications that he/she has been invited to answer.
