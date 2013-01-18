@@ -1,5 +1,3 @@
-.
-
 # wowzer:application
 
 An application resource is an individual response to an interview from a specific candidate. It's purpose is to track where in the application process the candidate is in.
