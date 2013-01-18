@@ -1,5 +1,3 @@
-.
-
 # wowzer:interview
 
 An interview resource internally holds all the information required to conduct an interview with a candidate (i.e. an application). Externally, it provides a way to reach all the existing applications, create new ones, and general information about the interview.
