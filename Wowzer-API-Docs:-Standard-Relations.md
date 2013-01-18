@@ -6,4 +6,4 @@ Note: This is not a comprehensive list.
 * previous : The previous resource(s) in a ordered collection
 * next : The next resource(s) in a ordered collection
 * first : The first resource(s) in a ordered collection
-* first : The last resource(s) in a ordered collection
+* last : The last resource(s) in a ordered collection
