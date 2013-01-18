@@ -1,5 +1,3 @@
-.
-
 ## Common Pitfalls
 
 Here are the common problems found when developing a client. Making sure that they are handled properly will ensure that changes in the server will not break the client.
