@@ -1,4 +1,4 @@
-## JSON Data Types
+# JSON Data Types
 
 All the data types described by the [JSON RFC](http://www.ietf.org/rfc/rfc4627.txt) may be used. For reference, these are:
 
@@ -9,7 +9,7 @@ All the data types described by the [JSON RFC](http://www.ietf.org/rfc/rfc4627.t
 * Object
 * Array
 
-## Special Data Types
+# Special Data Types
 
 Where the previous data types are not sufficient, other standards are used to fill the gaps:
 
