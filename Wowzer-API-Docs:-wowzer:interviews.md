@@ -1,5 +1,3 @@
-.
-
 # wowzer:interviews
 
 Collection resource consisting of [wowzer:interview](#) resources.
