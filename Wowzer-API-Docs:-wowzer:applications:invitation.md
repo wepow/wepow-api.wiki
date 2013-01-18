@@ -1,5 +1,3 @@
-.
-
 # wowzer:applications:invitation
 
 The representation of several applications' candidate invitation statuses. Use this resource to modify the [wowzer:application:invitation](#) of several applications at the same time.
