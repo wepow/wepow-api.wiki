@@ -1,5 +1,3 @@
-.
-
 # wowzer:applications
 
 Collection resource consisting of [wowzer:application](#) resources.
