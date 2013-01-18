@@ -1,5 +1,3 @@
-.
-
 # wowzer:notifications
 
 Collection resource consisting of all the [wowzer:notification](#) resources for the current API key.
