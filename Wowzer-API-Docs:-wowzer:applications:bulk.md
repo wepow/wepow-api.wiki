@@ -1,5 +1,3 @@
-.
-
 # wowzer:applications:bulk
 
 Resource where several [wowzer:application](#) resources can be created in a single request.
