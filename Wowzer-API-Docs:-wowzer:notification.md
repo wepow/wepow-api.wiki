@@ -1,5 +1,3 @@
-.
-
 # wowzer:notification
 
 Use a notification resource to receive updates on specific events.
