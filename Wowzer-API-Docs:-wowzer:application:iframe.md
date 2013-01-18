@@ -1,5 +1,3 @@
-.
-
 # wowzer:application:iframe
 
 This resource is a link to the web application where the answer of a candidate can be seen. By default, it is a read-only view, but the user can login to access more functionality.
