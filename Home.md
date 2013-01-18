@@ -23,7 +23,7 @@
 - Pagination Support
 - [wowzer:interview](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:interview)
 - [wowzer:interviews](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:interviews)
-- [wowzer:candidate](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:candidate)
+- [wowzer:candidate](wowzer:candidate)
 - [wowzer:application](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application)
 - [wowzer:application:status](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application:status)
 - [wowzer:application:invitation](https://github.com/wowzerinc/wowzer-api/wiki/Wowzer-API-Docs:-wowzer:application:invitation)
