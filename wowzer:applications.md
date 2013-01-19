@@ -17,7 +17,7 @@ Collection resource consisting of [wowzer:application](wowzer:application) resou
     <tr>
       <td>count</td>
       <td>Number</td>
-      <td>The total number of <a href='#'>wowzer:application</a> resources.</td>
+      <td>The total number of <a href='wowzer%3Aapplication'>wowzer:application</a> resources.</td>
     </tr>
   </tbody>
 </table>
