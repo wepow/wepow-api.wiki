@@ -57,7 +57,7 @@ A candidate resource has the basic personal information of the candidate, along 
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:applications</a></td>
+      <td><a href='wowzer%3Aapplications'>wowzer:applications</a></td>
       <td>The applications that are linked to this candidate</td>
     </tr>
   </tbody>
