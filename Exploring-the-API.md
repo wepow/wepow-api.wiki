@@ -17,7 +17,7 @@ Authorization: Basic d293emVyLmRldmVsb3BlckB3b3d6ZXIuY29tOjUwY2EzMmU1YTgzMjZjMGE
 
 # <a name="getting-api-key"></a>Getting an API key
 
-For the moment, we are manually setting up test data for parties interested in developing against the API. Please [contact us](developer@wowzer.com) to arrange this.
+For the moment, we are manually setting up test data for parties interested in developing against the API. Please [contact us](mailto:developer@wowzer.com) to arrange this.
 
 The API key for the production environment should be configurable by an administrative user of a Wowzer organization, as they have the ability to create and manage the organization's keys.
 
