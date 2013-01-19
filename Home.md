@@ -13,7 +13,7 @@
 ## [Common Tasks](Common-Tasks)
 - [Retrieving a candidate's applications](Common-Tasks#retrieving-candidate-applications)
 - [Resetting an application](Common-Tasks#resetting-application)
-- [Viewing a candidate's application](Common-Tasks#viewing-application)
+- [Viewing a candidate's application](Common-Tasks#viewing-candidate-application)
 - [Sending an application](Common-Tasks#sending-application)
 - [Receiving notifications](Common-Tasks#receiving-notifications)
 
