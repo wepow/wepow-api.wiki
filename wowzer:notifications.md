@@ -1,6 +1,6 @@
 # wowzer:notifications
 
-Collection resource consisting of all the [wowzer:notification](#) resources for the current API key.
+Collection resource consisting of all the [wowzer:notification](wowzer%3Anotification) resources for the current API key.
 
 ## Properties
 
@@ -17,7 +17,7 @@ Collection resource consisting of all the [wowzer:notification](#) resources for
     <tr>
       <td>count</td>
       <td>Number</td>
-      <td>The total number of <a href='#'>wowzer:notification</a> resources.</td>
+      <td>The total number of <a href='wowzer%3Anotification'>wowzer:notification</a> resources.</td>
     </tr>
   </tbody>
 </table>
@@ -39,7 +39,7 @@ Collection resource consisting of all the [wowzer:notification](#) resources for
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:notification</a></td>
+      <td><a href='wowzer%3Anotification'>wowzer:notification</a></td>
       <td>Individual notifications for the API key</td>
     </tr>
   </tbody>
