@@ -86,7 +86,7 @@ Collection resource consisting of all the [wowzer:notification](wowzer%3Anotific
 
 #### Request
 
-The desired values for the new [wowzer:notification](#) properties.
+The desired values for the new [wowzer:notification](wowzer%3Anotification) properties.
 
 #### Responses
 
