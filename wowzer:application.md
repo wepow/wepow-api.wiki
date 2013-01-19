@@ -64,27 +64,27 @@ An application resource is an individual response to an interview from a specifi
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:interview</a></td>
+      <td><a href='wowzer%3Ainterview'>wowzer:interview</a></td>
       <td>The interview that this application belongs to</td>
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:candidate</a></td>
+      <td><a href='wowzer%3Acandidate'>wowzer:candidate</a></td>
       <td>The candidate that this application belongs to</td>
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:application:iframe</a></td>
+      <td><a href='wowzer%3Aapplication%3Aiframe'>wowzer:application:iframe</a></td>
       <td>The link to the candidate's response in the Wowzer web app</td>
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:application:status</a></td>
+      <td><a href='wowzer%3Aapplication%3Astatus'>wowzer:application:status</a></td>
       <td>The status representation of the application - only available if the status can be modified</td>
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:application:invitation</a></td>
+      <td><a href='wowzer%3Aapplication%3Ainvitation'>wowzer:application:invitation</a></td>
       <td>The candidate's invitation representation for the application</td>
     </tr>
   </tbody>
