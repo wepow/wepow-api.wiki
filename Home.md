@@ -11,7 +11,7 @@
 - [Linked vs Embedded Relations](Exploring-the-API#linked-vs-embedded)
 
 ## [Common Tasks](Common-Tasks)
-- [Retrieving a candidate's applications](Common-Tasks#retrieving-application)
+- [Retrieving a candidate's applications](Common-Tasks#retrieving-candidate-applications)
 - [Resetting an application](Common-Tasks#resetting-application)
 - [Viewing a candidate's application](Common-Tasks#viewing-application)
 - [Sending an application](Common-Tasks#sending-application)
