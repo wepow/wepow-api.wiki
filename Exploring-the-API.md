@@ -17,7 +17,7 @@ Authorization: Basic d293emVyLmRldmVsb3BlckB3b3d6ZXIuY29tOjUwY2EzMmU1YTgzMjZjMGE
 
 # <a name="getting-api-key"></a>Getting an API key
 
-For the moment, we are manually setting up test data for parties interested in developing against the API. Please [contact us](#) to arrange this.
+For the moment, we are manually setting up test data for parties interested in developing against the API. Please [contact us](developer@wowzer.com) to arrange this.
 
 The API key for the production environment should be configurable by an administrative user of a Wowzer organization, as they have the ability to create and manage the organization's keys.
 
@@ -27,7 +27,7 @@ All Wowzer environments have a HAL Browser set-up in order to aid development an
 
 # <a name="relations-diagram"></a>Relations Diagram
 
-A diagram of all the Wowzer-specific relations, and how they interact with each other, can be [found here](https://www.dropbox.com/s/no3d0ybg2wk7j45/relations%20diagram.png). For the complete documentation of a specific relation, please refer to the [Relations](#) section.
+A diagram of all the Wowzer-specific relations, and how they interact with each other, can be [found here](https://www.dropbox.com/s/no3d0ybg2wk7j45/relations%20diagram.png). For the complete documentation of a specific relation, please refer to the Relations section.
 
 ## <a name="linked-vs-embedded"></a>Linked vs Embedded Relations
 
