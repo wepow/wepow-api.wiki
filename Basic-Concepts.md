@@ -4,7 +4,7 @@ The term REST is a tricky one. Without going into details, it has been misunders
 
 The Wowzer API can be considered "RESTful"-ish. If you've worked with APIs that model state as resources, and use HTTP verbs to denote actions on said resources, you won't find much difference. We only add one more constraint, which is HATEOAS.
 
-# Hypertext [hypertext]
+# Hypertext [hypertext] #
 
 HATEOAS, or [Hypertext As The Engine of Application State](http://martinfowler.com/articles/richardsonMaturityModel.html#level3), can be understood as following: to traverse the application, *links* which signal the *resources'* *relationships* must be followed.
 
