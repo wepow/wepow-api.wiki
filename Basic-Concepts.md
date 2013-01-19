@@ -1,4 +1,4 @@
-# RESTful API
+# RESTful API [rest-api]
 
 The term REST is a tricky one. Without going into details, it has been misunderstood and used to represent many different things, solidifying over the years into something different than originally intended.
 
