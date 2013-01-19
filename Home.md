@@ -1,7 +1,7 @@
 ## [Basic Concepts](Basic-Concepts)
-- REST API
-- Hypertext (RMM Level 3)
-- HAL Media Type
+- [REST API](Basic-Concepts#rest-api)
+- [Hypertext (RMM Level 3)](Basic-Concepts#hypertext)
+- [HAL Media Type](Basic-Concepts#hal)
 
 ## [Exploring the API](Exploring-the-API)
 - Authentication
