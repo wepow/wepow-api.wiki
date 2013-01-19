@@ -1,6 +1,6 @@
 # wowzer:interviews
 
-Collection resource consisting of [wowzer:interview](#) resources.
+Collection resource consisting of [wowzer:interview](wowzer%3Ainterview) resources.
 
 ## Properties
 
@@ -17,7 +17,7 @@ Collection resource consisting of [wowzer:interview](#) resources.
     <tr>
       <td>count</td>
       <td>Number</td>
-      <td>The total number of <a href='#'>wowzer:interview</a> resources.</td>
+      <td>The total number of <a href='wowzer%3Ainterview'>wowzer:interview</a> resources.</td>
     </tr>
   </tbody>
 </table>
@@ -39,12 +39,12 @@ Collection resource consisting of [wowzer:interview](#) resources.
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:interview</a></td>
+      <td><a href='wowzer%3Ainterview'>wowzer:interview</a></td>
       <td>An array of interview representations</td>
     </tr>
 
     <tr>
-      <td><a href='#'>wowzer:interview</a></td>
+      <td><a href='wowzer%3Ainterview'>wowzer:interview</a></td>
       <td>Templated -- A link to a specific interview</td>
     </tr>
   </tbody>
