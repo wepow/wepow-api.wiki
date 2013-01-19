@@ -4,18 +4,18 @@
 - [HAL Media Type](Basic-Concepts#hal)
 
 ## [Exploring the API](Exploring-the-API)
-- Authentication
-- Getting an API key
-- HAL Browser
-- Relations Diagram
-- Linked vs Embedded Relations
+- [Authentication](Exploring-the-API#authentication)
+- [Getting an API key](Exploring-the-API#getting-api-key)
+- [HAL Browser](Exploring-the-API#hal-browser)
+- [Relations Diagram](Exploring-the-API#relations-diagram)
+- [Linked vs Embedded Relations](Exploring-the-API#linked-vs-embedded)
 
 ## [Common Tasks](Common-Tasks)
-- Retrieving a candidate's applications
-- Resetting an application
-- Viewing a candidate's application
-- Sending an application
-- Receiving notifications
+- [Retrieving a candidate's applications](Common-Tasks#retrieving-application)
+- [Resetting an application](Common-Tasks#resetting-application)
+- [Viewing a candidate's application](Common-Tasks#viewing-application)
+- [Sending an application](Common-Tasks#sending-application)
+- [Receiving notifications](Common-Tasks#receiving-notifications)
 
 ## Relations
 - [Data Types](Data-Types)
@@ -36,6 +36,6 @@
 - [wowzer:notifications](wowzer%3Anotifications)
 
 ## [Developer Resources](Developer-Resources)
-- Common Pitfalls
-- Libraries
-- Debugging
+- [Common Pitfalls](Developer-Resources#common-pitfalls)
+- [Libraries](Developer-Resources#libraries)
+- [Debugging](Developer-Resources#debugging)
