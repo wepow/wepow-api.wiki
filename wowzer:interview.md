@@ -70,12 +70,12 @@ An interview resource internally holds all the information required to conduct a
     </tr>
 
     <tr>
-      <td><a href='wowzer%3Aapplications'>wowzer:applications</a></td>
+      <td><a href='/docs/wowzer%3Aapplications'>wowzer:applications</a></td>
       <td>The applications that are linked to this interview</td>
     </tr>
 
     <tr>
-      <td><a href='wowzer%3Aapplications%3Abulk'>wowzer:applications:bulk</a></td>
+      <td><a href='/docs/wowzer%3Aapplications%3Abulk'>wowzer:applications:bulk</a></td>
       <td>The relation where several applications can be created in a single request</td>
     </tr>
   </tbody>
