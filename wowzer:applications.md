@@ -1,6 +1,6 @@
-# wowzer:applications
+# Wowzer:applications
 
-Collection resource consisting of [wowzer:application](wowzer:application) resources.
+Collection resource consisting of [wowzer:application](/docs/wowzer:application) resources.
 
 ## Properties
 
@@ -17,7 +17,7 @@ Collection resource consisting of [wowzer:application](wowzer:application) resou
     <tr>
       <td>count</td>
       <td>Number</td>
-      <td>The total number of <a href='wowzer%3Aapplication'>wowzer:application</a> resources.</td>
+      <td>The total number of <a href='/docs/wowzer%3Aapplication'>wowzer:application</a> resources.</td>
     </tr>
   </tbody>
 </table>
@@ -39,27 +39,27 @@ Collection resource consisting of [wowzer:application](wowzer:application) resou
     </tr>
 
     <tr>
-      <td><a href='wowzer%3Ainterview'>wowzer:interview</a></td>
+      <td><a href='/docs/wowzer%3Ainterview'>wowzer:interview</a></td>
       <td>The interview that these applications belongs to</td>
     </tr>
 
     <tr>
-      <td><a href='wowzer%3Aapplication'>wowzer:application</a></td>
+      <td><a href='/docs/wowzer%3Aapplication'>wowzer:application</a></td>
       <td>An array of application representations</td>
     </tr>
 
     <tr>
-      <td><a href='wowzer%3Aapplication'>wowzer:application</a></td>
+      <td><a href='/docs/wowzer%3Aapplication'>wowzer:application</a></td>
       <td>Templated -- A link to a specific application</td>
     </tr>
 
     <tr>
-      <td><a href='wowzer%3Aapplications%3Astatus'>wowzer:applications:status</a></td>
+      <td><a href='/docs/wowzer%3Aapplications%3Astatus'>wowzer:applications:status</a></td>
       <td>Templated -- The status resource of several applications</td>
     </tr>
 
     <tr>
-      <td><a href='wowzer%3Aapplications%3Ainvitation'>wowzer:applications:invitation</a></td>
+      <td><a href='/docs/wowzer%3Aapplications%3Ainvitation'>wowzer:applications:invitation</a></td>
       <td>Templated -- The candidate invitation resource of several applications</td>
     </tr>
   </tbody>
@@ -125,7 +125,7 @@ Collection resource consisting of [wowzer:application](wowzer:application) resou
 
 #### Request
 
-A new [wowzer:application](wowzer%3Aapplication) can be created by sending the following params:
+A new [wowzer:application](/docs/wowzer%3Aapplication) can be created by sending the following params:
 
 * candidate : The candidate object that will be associated to the new application.
 * **candidate[email]** : The email of the candidate.
