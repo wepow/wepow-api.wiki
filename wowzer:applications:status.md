@@ -1,6 +1,6 @@
 # wowzer:applications:status
 
-The representation of several applications' statuses. Use this resource to modify the [wowzer:application:status](wowzer%3Aapplication%3Astatus) of several applications at the same time.
+The representation of several applications' statuses. Use this resource to modify the [wowzer:application:status](/docs/wowzer%3Aapplication%3Astatus) of several applications at the same time.
 
 ## Actions
 
@@ -14,7 +14,7 @@ To change the statuses, send the following:
 status : 'new'
 ```
 
-Currently the only transition possible is to `new` status when the application can be reset, which is signaled by the presence of a [wowzer:application:status](wowzer%3Aapplication%3Astatus) resource in the desired [wowzer:application](wowzer%3Aapplication) resource.
+Currently the only transition possible is to `new` status when the application can be reset, which is signaled by the presence of a [wowzer:application:status](/docs/wowzer%3Aapplication%3Astatus) resource in the desired [wowzer:application](/docs/wowzer%3Aapplication) resource.
 
 The ids of the applications are provided through a URI Template, in the following fashion:
 
