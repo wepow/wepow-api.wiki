@@ -1,4 +1,4 @@
-The following tasks are written from the perspective of a user driving the [HAL Browser Client](#link-to-hal-browser-doc-entry) manually. When building a client, one must decide which features are implemented and how to best translate these steps programmatically. As such, this is not a comprehensive list; it is intended as a way to become familiar with the API.
+The following tasks are written from the perspective of a user driving the [HAL Browser Client](https://api.wowzerapp.com/explorer/hal_browser.html) manually. When building a client, one must decide which features are implemented and how to best translate these steps programmatically. As such, this is not a comprehensive list; it is intended as a way to become familiar with the API.
 
 # <a name="retrieving-candidate-applications"></a>Retrieving a candidate's applications
 
