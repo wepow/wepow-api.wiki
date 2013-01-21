@@ -13,7 +13,7 @@ Coming soon.
 In order to see a candidate's application, you must first navigate to the appropriate application. There are several ways to go about this:
 
 * If you know the ID of the application, look for the [wowzer:application](wowzer%3Aapplication) templated relation.
-* If you know the ID of the candidate, look for the [wowzer:candidate](wowzer%3Acandidate) templated relation. From there, follow the [wowzer:applications](#) relation and find the desired [wowzer:application](wowzer%3Aapplication).
+* If you know the ID of the candidate, look for the [wowzer:candidate](wowzer%3Acandidate) templated relation. From there, follow the [wowzer:applications](wowzer%3Aapplications) relation and find the desired [wowzer:application](wowzer%3Aapplication).
 * If you know the ID of the interview, look for the [wowzer:interviews](wowzer%3Ainterviews) relation. Afterwards, find the corresponding interview. From there, follow the [wowzer:applications](wowzer%3Aapplications) relation and find the desired [wowzer:application](wowzer%3Aapplication).
 
 Once you are at the desired [wowzer:application](wowzer%3Aapplication), simply follow the relation [wowzer:application:iframe](wowzer%3Aapplication%3Aiframe), which can be opened as an iframe or as a stand-alone page.
