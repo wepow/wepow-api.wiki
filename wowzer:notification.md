@@ -2,7 +2,7 @@
 
 Use a notification resource to receive updates on specific events.
 
-The currently supported notification is `application_status`, which will send the full [wowzer:application](wowzer%3Aapplication) representation whenever the `status` of any application changes.
+The currently supported notification is `application_status`, which will send the full [wowzer:application](/docs/wowzer%3Aapplication) representation whenever the `status` of any application changes.
 
 ## Properties
 
