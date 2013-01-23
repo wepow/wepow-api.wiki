@@ -33,6 +33,12 @@ A candidate resource has the basic personal information of the candidate, along 
     </tr>
 
     <tr>
+      <td>name</td>
+      <td>String</td>
+      <td>The candidate's full name</td>
+    </tr>
+
+    <tr>
       <td>email</td>
       <td>String</td>
       <td>The candidate's email where the applications are sent</td>
