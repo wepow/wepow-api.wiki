@@ -1,4 +1,4 @@
-# Wowzer:applications
+# wowzer:applications
 
 Collection resource consisting of [wowzer:application](/docs/wowzer:application) resources.
 
