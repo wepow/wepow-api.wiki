@@ -88,6 +88,12 @@ Collection resource consisting of all the [wowzer:notification](/docs/wowzer%3An
 
 The desired values for the new [wowzer:notification](/docs/wowzer%3Anotification) properties.
 
+Sample request:
+
+```
+{ "callback_url" : "https://sample.com/endpoint", "target": "application_status", ... }
+```
+
 #### Responses
 
 * 204: The resource has been updated.
