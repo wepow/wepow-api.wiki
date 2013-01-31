@@ -5,6 +5,7 @@
 
 ## [Exploring the API](/docs/Exploring-the-API)
 - [Authentication](/docs/Exploring-the-API#authentication)
+- [Request Headers](/docs/Exploring-the-API#request-headers)
 - [Getting an API key](/docs/Exploring-the-API#getting-api-key)
 - [HAL Browser](/docs/Exploring-the-API#hal-browser)
 - [Relations Diagram](/docs/Exploring-the-API#relations-diagram)
