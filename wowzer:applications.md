@@ -137,7 +137,7 @@ Only the email is required, although it is strongly recommended to include every
 Sample request:
 
 ```
-candidate : { email : 'candidate@email.com', first_name : 'John', last_name : 'Doe' }
+{ "candidate" : { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe" } }
 ```
 
 #### Responses
