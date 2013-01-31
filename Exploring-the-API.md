@@ -15,6 +15,15 @@ For the sample credentials `wowzer.developer@wowzer.com:50ca32e5a8326c0a3c000001
 Authorization: Basic d293emVyLmRldmVsb3BlckB3b3d6ZXIuY29tOjUwY2EzMmU1YTgzMjZjMGEzYzAwMDAwMQ==
 ```
 
+# <a name="request-headers"></a>Request Headers
+
+Along with the Authorization header, the following are also necessary:
+
+```
+Accept application/hal+json
+Content-Type application/json
+```
+
 # <a name="getting-api-key"></a>Getting an API key
 
 For the moment, we are manually setting up test data for parties interested in developing against the API. Please [contact us](mailto:developer@wowzer.com) to arrange this.
