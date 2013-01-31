@@ -20,8 +20,8 @@ Authorization: Basic d293emVyLmRldmVsb3BlckB3b3d6ZXIuY29tOjUwY2EzMmU1YTgzMjZjMGE
 Along with the Authorization header, the following are also necessary:
 
 ```
-Accept application/hal+json
-Content-Type application/json
+Accept: application/hal+json
+Content-Type: application/json
 ```
 
 # <a name="getting-api-key"></a>Getting an API key
