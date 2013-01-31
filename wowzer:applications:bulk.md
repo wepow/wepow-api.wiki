@@ -21,8 +21,8 @@ Sample request:
 ```
 The following requests are equivalent.
 
-candidates : [ { candidate : { email : 'candidate@email.com', first_name : 'John', last_name : 'Doe' } } ]
-candidates : [ { email : 'candidate@email.com', first_name : 'John', last_name : 'Doe' } ]
+{ "candidates" : [ { "candidate" : { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe" } } ]
+{ "candidates" : [ { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe" } ]
 ```
 
 #### Responses
