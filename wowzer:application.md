@@ -41,7 +41,7 @@ An application resource is an individual response to an interview from a specifi
     <tr>
       <td>status</td>
       <td>String</td>
-      <td>The status of the application — supported values: [new, sent, in_progress, completed, expired]</td>
+      <td>The status of the application — supported values: [new, sent, delivered, opened, started, in_progress, completed, expired]</td>
     </tr>
 
     <tr>
