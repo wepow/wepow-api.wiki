@@ -12,4 +12,4 @@ This link has the key `"name" : "iframe"`, and leads to a read-only view of the 
 
 Due to security measures, this link is only valid once and for a limited amount of time, so it should not be stored for later use. Every time this resource is present, the link's tokens will be regenerated to ensure freshness.
 
-Since this link leads to a minimalist version (both visually and in terms of functionality) of the candidate's response, it is intended for embedding as an iframe inside other applications.
+Since this link leads to a minimalist version (both visually and in terms of functionality) of the candidate's response, it is intended for embedding purposes as an iframe inside other applications.
