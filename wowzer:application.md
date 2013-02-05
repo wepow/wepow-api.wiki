@@ -2,6 +2,17 @@
 
 An application resource is an individual response to an interview from a specific candidate. It's purpose is to track where in the application process the candidate is in.
 
+The statuses have the following meanings:
+
+* new : The application has been created
+* sent : The application invitation has been sent to the candidate's email
+* delivered : The email has arrived to the candidate's email server
+* opened : The candidate has opened the invitation email
+* started : The candidate has opened the application link
+* in_progress : The candidate has begun answering the application
+* completed : The candidate has finished the application
+* expired : The interview or the application has expired
+
 ## Properties
 
 <table>
