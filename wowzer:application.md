@@ -91,7 +91,7 @@ The statuses have the following meanings:
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplication%3Aiframe'>wowzer:application:iframe</a></td>
+      <td><a href='/docs/wowzer%3Aapplication%3Aresponse'>wowzer:application:response</a></td>
       <td>The link to the candidate's response in the Wowzer web app</td>
     </tr>
 
