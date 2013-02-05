@@ -28,7 +28,7 @@
 - [wowzer:application](/docs/wowzer%3Aapplication)
 - [wowzer:application:status](/docs/wowzer%3Aapplication%3Astatus)
 - [wowzer:application:invitation](/docs/wowzer%3Aapplication%3Ainvitation)
-- [wowzer:application:iframe](/docs/wowzer%3Aapplication%3Aiframe)
+- [wowzer:application:response](/docs/wowzer%3Aapplication%3Aresponse)
 - [wowzer:applications](/docs/wowzer%3Aapplications)
 - [wowzer:applications:bulk](/docs/wowzer%3Aapplications%3Abulk)
 - [wowzer:applications:status](/docs/wowzer%3Aapplications%3Astatus)
