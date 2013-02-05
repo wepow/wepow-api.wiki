@@ -8,6 +8,8 @@ This link has the key `"name" : "standard"`, and leads to the candidate's respon
 
 ## Iframe
 
-This link has the key `"name" : "iframe"`, and leads to a read-only view of the candidate's response in the Wowzer's web application, which doesn't require authentication. If the users are logged in, or log in once reaching this view, they will have access to their usual write permissions.
+This link has the key `"name" : "iframe"`, and leads to a read-only view of the candidate's response in the Wowzer's web application, which authenticates the current user via URL tokens. If the user has previously logged in, he or she will have access to write permissions as well.
 
-This link is valid for a limited time, so it should not be stored for later use. Every time this resource is present, the link's tokens will be regenerated to ensure freshness. At the same time, any specific link will only work a limited amount of times before logging in becomes necessary.
+Due to security measures, this link is only valid once and for a limited amount of time, so it should not be stored for later use. Every time this resource is present, the link's tokens will be regenerated to ensure freshness.
+
+Since this link leads to a minimalist version (both visually and in terms of functionality) of the candidate's response, it is intended for embedding as an iframe inside other applications.
