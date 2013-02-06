@@ -23,7 +23,7 @@ Since this link leads to a minimalist version (both visually and in terms of fun
     "name": "standard"
   },
   {
-    "href": "https://wowzer.lvh.me/en/applications/4fbe6/answers/0012?auth_token=4066830e612d48449816b9f7dcdb2e3d&layout=iframe",
+    "href": "https://wowzer.lvh.me/en/applications/4fbe6/answers/0012?auth_token=2e3d&layout=iframe",
     "name": "iframe"
   }
 ]
