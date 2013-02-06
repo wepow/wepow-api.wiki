@@ -19,11 +19,11 @@ Since this link leads to a minimalist version (both visually and in terms of fun
 ```
 "wowzer:application:response": [
   {
-    "href": "https://wowzer.lvh.me/en/interview_questionnaires/4fbe6fe6a8326c0de7000003/answers/4fbe7579a8326c0de7000012",
+    "href": "https://wowzer.lvh.me/en/applications/4fbe6/answers/0012",
     "name": "standard"
   },
   {
-    "href": "https://wowzer.lvh.me/en/interview_questionnaires/4fbe6fe6a8326c0de7000003/answers/4fbe7579a8326c0de7000012?auth_token=4066830e612d48449816b9f7dcdb2e3d&layout=iframe",
+    "href": "https://wowzer.lvh.me/en/applications/4fbe6/answers/0012?auth_token=4066830e612d48449816b9f7dcdb2e3d&layout=iframe",
     "name": "iframe"
   }
 ]
