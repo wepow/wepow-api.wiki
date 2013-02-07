@@ -8,7 +8,6 @@
 - [Request Headers](/docs/Exploring-the-API#request-headers)
 - [Getting an API key](/docs/Exploring-the-API#getting-api-key)
 - [HAL Browser](/docs/Exploring-the-API#hal-browser)
-- [Relations Diagram](/docs/Exploring-the-API#relations-diagram)
 - [Linked vs Embedded Relations](/docs/Exploring-the-API#linked-vs-embedded)
 
 ## [Common Tasks](/docs/Common-Tasks)
