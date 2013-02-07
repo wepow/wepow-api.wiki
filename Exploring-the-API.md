@@ -34,10 +34,6 @@ The API key for the production environment should be configurable by an administ
 
 All Wowzer environments have a HAL Browser set-up in order to aid development and send requests to the API. The production-environment browser can be [found here](https://api.wowzerapp.com/explorer/hal_browser.html), and the staging-environment browser can be [found here](https://api.wowzer.ws/explorer/hal_browser.html). Everything that can be done with the API can be done through this client, and all the documentation is linked through the `docs` links. Feel free to use this client as a baseline for your own implementation.
 
-# <a name="relations-diagram"></a>Relations Diagram
-
-A diagram of all the Wowzer-specific relations, and how they interact with each other, can be [found here](https://www.dropbox.com/s/no3d0ybg2wk7j45/relations%20diagram.png). For the complete documentation of a specific relation, please refer to the Relations section.
-
 ## <a name="linked-vs-embedded"></a>Linked vs Embedded Relations
 
 While exploring the API and following the relations in the provided diagram, you might notice that some relations are linked and some are embedded. These are **server side** optimizations, designed to reduce the number of requests that the clients need to do to achieve the same results. However, this means that a relation that was once a link can arrive in the next request as an embedded object! How do we deal with this?
