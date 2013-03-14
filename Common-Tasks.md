@@ -16,7 +16,7 @@ In order to see a candidate's application, you must first navigate to the approp
 * If you know the ID of the candidate, look for the [wowzer:candidate](/docs/wowzer%3Acandidate) templated relation. From there, follow the [wowzer:applications](/docs/wowzer%3Aapplications) relation and find the desired [wowzer:application](/docs/wowzer%3Aapplication).
 * If you know the ID of the interview, look for the [wowzer:interviews](/docs/wowzer%3Ainterviews) relation. Afterwards, find the corresponding interview. From there, follow the [wowzer:applications](/docs/wowzer%3Aapplications) relation and find the desired [wowzer:application](/docs/wowzer%3Aapplication).
 
-Once you are at the desired [wowzer:application](/docs/wowzer%3Aapplication), simply follow the relation [wowzer:application:iframe](/docs/wowzer%3Aapplication%3Aiframe), which can be opened as an iframe or as a stand-alone page.
+Once you are at the desired [wowzer:application](/docs/wowzer%3Aapplication), simply follow the relation [wowzer:application:response](/docs/wowzer%3Aapplication%3Aresponse), which can be opened as an iframe or as a stand-alone page.
 
 # <a name="sending-application"></a>Sending an application
 
