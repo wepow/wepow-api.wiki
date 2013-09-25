@@ -1,4 +1,4 @@
-# wowzer:application:invitation
+# wepow:application:invitation
 
 The representation of an application's candidate invitation status. Use this resource to resend the email invitation to a candidate.
 

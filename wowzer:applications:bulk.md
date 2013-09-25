@@ -1,6 +1,6 @@
-# wowzer:applications:bulk
+# wepow:applications:bulk
 
-Resource where several [wowzer:application](/docs/wowzer%3Aapplication) resources can be created in a single request.
+Resource where several [wepow:application](/docs/wepow%3Aapplication) resources can be created in a single request.
 
 ## Actions
 
@@ -12,7 +12,7 @@ The following params must be sent:
 
 * candidates : An object containing an array of candidate objects (i.e. new application data objects).
 
-Refer to the [wowzer:applications](/docs/wowzer%3Aapplications) resource for the necessary params for a new application.
+Refer to the [wepow:applications](/docs/wepow%3Aapplications) resource for the necessary params for a new application.
 
 For convenience, each of the applications that wishes to be created can be sent as a hash or as a hash with the `candidate` key.
 

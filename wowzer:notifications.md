@@ -1,6 +1,6 @@
-# wowzer:notifications
+# wepow:notifications
 
-Collection resource consisting of all the [wowzer:notification](/docs/wowzer%3Anotification) resources for the current API key.
+Collection resource consisting of all the [wepow:notification](/docs/wepow%3Anotification) resources for the current API key.
 
 ## Properties
 
@@ -17,7 +17,7 @@ Collection resource consisting of all the [wowzer:notification](/docs/wowzer%3An
     <tr>
       <td>count</td>
       <td>Number</td>
-      <td>The total number of <a href='/docs/wowzer%3Anotification'>wowzer:notification</a> resources.</td>
+      <td>The total number of <a href='/docs/wepow%3Anotification'>wepow:notification</a> resources.</td>
     </tr>
   </tbody>
 </table>
@@ -39,7 +39,7 @@ Collection resource consisting of all the [wowzer:notification](/docs/wowzer%3An
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Anotification'>wowzer:notification</a></td>
+      <td><a href='/docs/wepow%3Anotification'>wepow:notification</a></td>
       <td>Individual notifications for the API key</td>
     </tr>
   </tbody>
@@ -52,7 +52,7 @@ Collection resource consisting of all the [wowzer:notification](/docs/wowzer%3An
   "count" : 1,
 
   "_embedded" : {
-    "wowzer:notification": [
+    "wepow:notification": [
       {
         "id": "50cbad05a8326c0358000007",
         "callback_url": "http://sample.url/endpoint",
@@ -86,7 +86,7 @@ Collection resource consisting of all the [wowzer:notification](/docs/wowzer%3An
 
 #### Request
 
-The desired values for the new [wowzer:notification](/docs/wowzer%3Anotification) properties.
+The desired values for the new [wepow:notification](/docs/wepow%3Anotification) properties.
 
 Sample request:
 

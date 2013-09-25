@@ -1,4 +1,4 @@
-# wowzer:application
+# wepow:application
 
 An application resource is an individual response to an interview from a specific candidate. It's purpose is to track where in the application process the candidate is in.
 
@@ -81,27 +81,27 @@ The statuses have the following meanings:
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Ainterview'>wowzer:interview</a></td>
+      <td><a href='/docs/wepow%3Ainterview'>wepow:interview</a></td>
       <td>The interview that this application belongs to</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Acandidate'>wowzer:candidate</a></td>
+      <td><a href='/docs/wepow%3Acandidate'>wepow:candidate</a></td>
       <td>The candidate that this application belongs to</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplication%3Aresponse'>wowzer:application:response</a></td>
-      <td>The link to the candidate's response in the Wowzer web app</td>
+      <td><a href='/docs/wepow%3Aapplication%3Aresponse'>wepow:application:response</a></td>
+      <td>The link to the candidate's response in the WePow web app</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplication%3Astatus'>wowzer:application:status</a></td>
+      <td><a href='/docs/wepow%3Aapplication%3Astatus'>wepow:application:status</a></td>
       <td>The status representation of the application - only available if the status can be modified</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplication%3Ainvitation'>wowzer:application:invitation</a></td>
+      <td><a href='/docs/wepow%3Aapplication%3Ainvitation'>wepow:application:invitation</a></td>
       <td>The candidate's invitation representation for the application</td>
     </tr>
   </tbody>
@@ -120,10 +120,10 @@ The statuses have the following meanings:
     "self": {
       "href": "/hypermedia/applications/4fbe6fe6a8326c0de7000003"
     },
-    "wowzer:interview": {
+    "wepow:interview": {
       "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049"
     },
-    "wowzer:candidate": {
+    "wepow:candidate": {
       "href": "/hypermedia/candidates/4fbe6fe6a8326c0de7000001"
     }
   }

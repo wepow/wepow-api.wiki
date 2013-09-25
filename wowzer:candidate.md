@@ -1,4 +1,4 @@
-# wowzer:candidate
+# wepow:candidate
 
 A candidate resource has the basic personal information of the candidate, along with all the applications that he/she has been invited to answer.
 
@@ -63,7 +63,7 @@ A candidate resource has the basic personal information of the candidate, along 
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplications'>wowzer:applications</a></td>
+      <td><a href='/docs/wepow%3Aapplications'>wepow:applications</a></td>
       <td>The applications that are linked to this candidate</td>
     </tr>
   </tbody>
@@ -79,7 +79,7 @@ A candidate resource has the basic personal information of the candidate, along 
   "email": "test@test.com",
 
   "_embedded": {
-    "wowzer:application": [
+    "wepow:application": [
       {
         "id": "4fbe6fe6a8326c0de7000003",
         "date_sent": "2012-05-24T17:29:13+00:00",
@@ -90,10 +90,10 @@ A candidate resource has the basic personal information of the candidate, along 
           "self": {
             "href": "/hypermedia/applications/4fbe6fe6a8326c0de7000003"
           },
-          "wowzer:interview": {
+          "wepow:interview": {
             "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049"
           },
-          "wowzer:candidate": {
+          "wepow:candidate": {
             "href": "/hypermedia/candidates/4fbe6fe6a8326c0de7000001"
           }
         }

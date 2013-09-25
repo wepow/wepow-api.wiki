@@ -1,4 +1,4 @@
-# wowzer:application:status
+# wepow:application:status
 
 The representation of an application's status. Use this resource to modify the status (when applicable) of an application; for example, to reset an application that is `in_progress` to the `new` state, destroying all the existing answers and allowing the candidate the start from zero.
 

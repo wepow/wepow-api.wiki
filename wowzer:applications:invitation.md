@@ -1,6 +1,6 @@
-# wowzer:applications:invitation
+# wepow:applications:invitation
 
-The representation of several applications' candidate invitation statuses. Use this resource to modify the [wowzer:application:invitation](/docs/wowzer%3Aapplication%3Ainvitation) of several applications at the same time.
+The representation of several applications' candidate invitation statuses. Use this resource to modify the [wepow:application:invitation](/docs/wepow%3Aapplication%3Ainvitation) of several applications at the same time.
 
 ## Actions
 
@@ -12,7 +12,7 @@ The ids of the applications are provided through a URI Template, in the followin
 
 ```
 Template:
-"wowzer:applications:invitation": {
+"wepow:applications:invitation": {
   "templated": true,
   "href": "/hypermedia/applications/{ids}/resend"
 }

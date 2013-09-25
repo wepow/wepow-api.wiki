@@ -1,6 +1,6 @@
-# wowzer:applications
+# wepow:applications
 
-Collection resource consisting of [wowzer:application](/docs/wowzer:application) resources.
+Collection resource consisting of [wepow:application](/docs/wepow:application) resources.
 
 ## Properties
 
@@ -17,7 +17,7 @@ Collection resource consisting of [wowzer:application](/docs/wowzer:application)
     <tr>
       <td>count</td>
       <td>Number</td>
-      <td>The total number of <a href='/docs/wowzer%3Aapplication'>wowzer:application</a> resources.</td>
+      <td>The total number of <a href='/docs/wepow%3Aapplication'>wepow:application</a> resources.</td>
     </tr>
   </tbody>
 </table>
@@ -39,27 +39,27 @@ Collection resource consisting of [wowzer:application](/docs/wowzer:application)
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Ainterview'>wowzer:interview</a></td>
+      <td><a href='/docs/wepow%3Ainterview'>wepow:interview</a></td>
       <td>The interview that these applications belongs to</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplication'>wowzer:application</a></td>
+      <td><a href='/docs/wepow%3Aapplication'>wepow:application</a></td>
       <td>An array of application representations</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplication'>wowzer:application</a></td>
+      <td><a href='/docs/wepow%3Aapplication'>wepow:application</a></td>
       <td>Templated -- A link to a specific application</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplications%3Astatus'>wowzer:applications:status</a></td>
+      <td><a href='/docs/wepow%3Aapplications%3Astatus'>wepow:applications:status</a></td>
       <td>Templated -- The status resource of several applications</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplications%3Ainvitation'>wowzer:applications:invitation</a></td>
+      <td><a href='/docs/wepow%3Aapplications%3Ainvitation'>wepow:applications:invitation</a></td>
       <td>Templated -- The candidate invitation resource of several applications</td>
     </tr>
   </tbody>
@@ -72,7 +72,7 @@ Collection resource consisting of [wowzer:application](/docs/wowzer:application)
   "count" : 1,
 
   "_embedded" : {
-    "wowzer:application": [
+    "wepow:application": [
       {
         "id": "4fbe6fe6a8326c0de7000003",
         "evaluation_status": "pending",
@@ -82,10 +82,10 @@ Collection resource consisting of [wowzer:application](/docs/wowzer:application)
           "self": {
             "href": "/hypermedia/applications/4fbe6fe6a8326c0de7000003"
           },
-          "wowzer:interview": {
+          "wepow:interview": {
             "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049"
           },
-          "wowzer:candidate": {
+          "wepow:candidate": {
             "href": "/hypermedia/candidates/4fbe6fe6a8326c0de7000001"
           }
         }
@@ -97,15 +97,15 @@ Collection resource consisting of [wowzer:application](/docs/wowzer:application)
     "self": {
       "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049/applications"
     },
-    "wowzer:application": {
+    "wepow:application": {
       "templated": true,
       "href": "/hypermedia/applications{/id}"
     },
-    "wowzer:applications:status": {
+    "wepow:applications:status": {
       "templated": true,
       "href": "/hypermedia/applications/{ids}/reset"
     },
-    "wowzer:applications:invitation": {
+    "wepow:applications:invitation": {
       "templated": true,
       "href": "/hypermedia/applications/{ids}/resend"
     }
@@ -125,7 +125,7 @@ Collection resource consisting of [wowzer:application](/docs/wowzer:application)
 
 #### Request
 
-A new [wowzer:application](/docs/wowzer%3Aapplication) can be created by sending the following params:
+A new [wepow:application](/docs/wepow%3Aapplication) can be created by sending the following params:
 
 * candidate : The candidate object that will be associated to the new application.
 * **candidate[email]** : The email of the candidate.

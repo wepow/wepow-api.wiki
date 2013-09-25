@@ -1,10 +1,10 @@
-# wowzer:notification
+# wepow:notification
 
 Use a notification resource to receive updates on specific events.
 
-The currently supported notification is `application_status`, which will send the full [wowzer:application](/docs/wowzer%3Aapplication) representation whenever the `status` of any application changes.
+The currently supported notification is `application_status`, which will send the full [wepow:application](/docs/wepow%3Aapplication) representation whenever the `status` of any application changes.
 
-The notification will be considered as received as long as a status code of 2xx is returned from the callback url. In the event of a status code of 4xx or 5xx, Wowzer will attempt to send the notification again at progressively longer intervals, giving up after a few days. Make sure to validate the `date_updated` property of the [wowzer:application](/docs/wowzer%3Aapplication) object, and ignore anything which is older than the last accepted notification.
+The notification will be considered as received as long as a status code of 2xx is returned from the callback url. In the event of a status code of 4xx or 5xx, WePow will attempt to send the notification again at progressively longer intervals, giving up after a few days. Make sure to validate the `date_updated` property of the [wepow:application](/docs/wepow%3Aapplication) object, and ignore anything which is older than the last accepted notification.
 
 ## Properties
 

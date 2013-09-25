@@ -1,6 +1,6 @@
-# wowzer:interviews
+# wepow:interviews
 
-Collection resource consisting of [wowzer:interview](/docs/wowzer%3Ainterview) resources.
+Collection resource consisting of [wepow:interview](/docs/wepow%3Ainterview) resources.
 
 ## Properties
 
@@ -17,7 +17,7 @@ Collection resource consisting of [wowzer:interview](/docs/wowzer%3Ainterview) r
     <tr>
       <td>count</td>
       <td>Number</td>
-      <td>The total number of <a href='/docs/wowzer%3Ainterview'>wowzer:interview</a> resources.</td>
+      <td>The total number of <a href='/docs/wepow%3Ainterview'>wepow:interview</a> resources.</td>
     </tr>
   </tbody>
 </table>
@@ -39,12 +39,12 @@ Collection resource consisting of [wowzer:interview](/docs/wowzer%3Ainterview) r
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Ainterview'>wowzer:interview</a></td>
+      <td><a href='/docs/wepow%3Ainterview'>wepow:interview</a></td>
       <td>An array of interview representations</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Ainterview'>wowzer:interview</a></td>
+      <td><a href='/docs/wepow%3Ainterview'>wepow:interview</a></td>
       <td>Templated -- A link to a specific interview</td>
     </tr>
   </tbody>
@@ -57,7 +57,7 @@ Collection resource consisting of [wowzer:interview](/docs/wowzer%3Ainterview) r
   "count" : 1,
 
   "_embedded" : {
-    "wowzer:interview": [
+    "wepow:interview": [
     {
         "id": "4fbe6d9ca8326c0c25000049",
         "title": "IPX Tech Lead",
@@ -69,10 +69,10 @@ Collection resource consisting of [wowzer:interview](/docs/wowzer%3Ainterview) r
           "self": {
             "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049"
           },
-          "wowzer:applications": {
+          "wepow:applications": {
             "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049/applications"
           },
-          "wowzer:applications:bulk": {
+          "wepow:applications:bulk": {
             "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049/applications/bulk_create"
           }
         }
@@ -84,7 +84,7 @@ Collection resource consisting of [wowzer:interview](/docs/wowzer%3Ainterview) r
     "self": {
       "href": "/hypermedia/interviews"
     },
-    "wowzer:interview": {
+    "wepow:interview": {
       "templated": true,
       "href": "/hypermedia/interviews{/id}"
     }

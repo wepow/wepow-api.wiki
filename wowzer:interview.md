@@ -1,4 +1,4 @@
-# wowzer:interview
+# wepow:interview
 
 An interview resource internally holds all the information required to conduct an interview with a candidate (i.e. an application). Externally, it provides a way to reach all the existing applications, create new ones, and general information about the interview.
 
@@ -70,12 +70,12 @@ An interview resource internally holds all the information required to conduct a
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplications'>wowzer:applications</a></td>
+      <td><a href='/docs/wepow%3Aapplications'>wepow:applications</a></td>
       <td>The applications that are linked to this interview</td>
     </tr>
 
     <tr>
-      <td><a href='/docs/wowzer%3Aapplications%3Abulk'>wowzer:applications:bulk</a></td>
+      <td><a href='/docs/wepow%3Aapplications%3Abulk'>wepow:applications:bulk</a></td>
       <td>The relation where several applications can be created in a single request</td>
     </tr>
   </tbody>
@@ -95,10 +95,10 @@ An interview resource internally holds all the information required to conduct a
     "self": {
       "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049"
     },
-    "wowzer:applications": {
+    "wepow:applications": {
       "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049/applications"
     },
-    "wowzer:applications:bulk": {
+    "wepow:applications:bulk": {
       "href": "/hypermedia/interviews/4fbe6d9ca8326c0c25000049/applications/bulk_create"
     }
   }
