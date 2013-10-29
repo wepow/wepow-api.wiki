@@ -21,11 +21,11 @@ Sample request:
 ```
 The following requests are equivalent.
 
-{ "candidates" : [ { "candidate" : { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe" } } ] }
-{ "candidates" : [ { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe" } ] }
+{ "candidates" : [ { "candidate" : { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe", "external_id" : "123456789" } } ] }
+{ "candidates" : [ { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe", "external_id" : "123456789" } ] }
 ```
 
 #### Responses
 
-* 204: The applications were received and creation has been attempted.
+* 202: The applications were received and creation has been attempted.
 * 422: The interview is not accepting new applications.
