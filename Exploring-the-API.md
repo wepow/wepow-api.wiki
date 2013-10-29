@@ -32,7 +32,7 @@ The API key for the production environment should be configurable by an administ
 
 # <a name="hal-browser"></a>HAL Browser
 
-All WePow environments have a HAL Browser set-up in order to aid development and send requests to the API. The production-environment browser can be [found here](https://api.wepowapp.com/explorer/hal_browser.html), and the staging-environment browser can be [found here](https://api.wepow.ws/explorer/hal_browser.html). Everything that can be done with the API can be done through this client, and all the documentation is linked through the `docs` links. Feel free to use this client as a baseline for your own implementation.
+All WePow environments have a HAL Browser set-up in order to aid development and send requests to the API. The production-environment browser can be [found here](https://api.wepowapp.com/explorer/hal_browser.html), and the staging-environment browser can be [found here](https://api.wopow.co/explorer/hal_browser.html). Everything that can be done with the API can be done through this client, and all the documentation is linked through the `docs` links. Feel free to use this client as a baseline for your own implementation.
 
 ## <a name="linked-vs-embedded"></a>Linked vs Embedded Relations
 
