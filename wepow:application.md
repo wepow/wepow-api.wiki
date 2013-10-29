@@ -61,6 +61,12 @@ The statuses have the following meanings:
       <td>The status of the application's evaluation — supported values: [approved, pending, dismissed]</td>
     </tr>
 
+    <tr>
+      <td>external_id</td>
+      <td>String</td>
+      <td>Use this field to track new applications and link them to a different system. This field can only be set upon creation, and cannot be edited</td>
+    </tr>
+
   </tbody>
 </table>
 
