@@ -131,13 +131,14 @@ A new [wepow:application](/docs/wepow%3Aapplication) can be created by sending t
 * **candidate[email]** : The email of the candidate.
 * candidate[first_name] : The first name of the candidate (or equivalent).
 * candidate[last_name] : The last name of the candidate (or equivalent).
+* candidate[external_id] : An ID that will be linked to the resulting application. Setting this field will allow clients to link applications to their own systems when the notifications arrive.
 
-Only the email is required, although it is strongly recommended to include everything, as this will aid in searching and improve the recruiter's experience. If the candidate already exists, the new application will be sent to him / her. Otherwise, a new candidate will be created and the new application will be sent to him / her.
+Only the email is required, although it is strongly recommended to include everything, as this will improve the candidate search function. If the candidate already exists, the new application will be sent to him / her. Otherwise, a new candidate will be created and the new application will be sent to him / her.
 
 Sample request:
 
 ```
-{ "candidate" : { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe" } }
+{ "candidate" : { "email" : "candidate@email.com", "first_name" : "John", "last_name" : "Doe", "external_id" : "123456789" } }
 ```
 
 #### Responses
