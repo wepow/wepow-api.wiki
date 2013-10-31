@@ -54,6 +54,6 @@ When looking for a relation, the process is as follows:
 * If not found, look for the relation in the links array.
 * Populate the values found, lazy-load the rest.
 
-By lazy-loading, it should be understood to use the [Hypermedia Proxy Pattern](https://secure.designinghypermediaapis.com/nodes/awjuwijyoowc), meaning that the fetching of the missing value (through the full representation, by following the relation link) should happen until it is required. This avoid unnecessary requests, and allows the server to optimize the responses dynamically. Note that although an embedded representation may not be up-to-date, they are safe to use. If the up-to-date representation is truly needed, follow the `self` link.
+By lazy-loading, it should be understood to use the [Hypermedia Proxy Pattern](https://secure.designinghypermediaapis.com/nodes/awjuwijyoowc), meaning that the fetching of the missing value (through the full representation, by following the relation link) should happen until it is required. This avoids unnecessary requests, and allows the server to optimize the responses dynamically. Note that although an embedded representation may not be up-to-date, they are safe to use. If the up-to-date representation is truly needed, follow the `self` link.
 
 It is strongly recommended to [watch Jon Moore's talk](http://vimeo.com/20781278) for a demonstration of this concept.
