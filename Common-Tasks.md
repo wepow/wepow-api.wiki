@@ -2,11 +2,11 @@ The following tasks are written from the perspective of a user driving the [HAL 
 
 # <a name="retrieving-candidate-applications"></a>Retrieving a candidate's applications
 
-Coming soon.
+Documentation coming soon.
 
 # <a name="resetting-application"></a>Resetting an application
 
-Coming soon.
+Documentation coming soon.
 
 # <a name="viewing-candidate-application"></a>Viewing a candidate's application
 
@@ -32,4 +32,4 @@ While the name information is optional, we strongly encourage sending it, as it 
 
 # <a name="receiving-notifications"></a>Receiving notifications
 
-Coming soon.
+Documentation coming soon.
