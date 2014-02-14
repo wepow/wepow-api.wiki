@@ -12,7 +12,7 @@ The organization subdomain is used as the identifier, and the user email is used
 For the sample credentials `wepow.developer@wepow.com:50ca32e5a8326c0a3c000001`, the resulting header would look as follows:
 
 ```
-Authorization: Basic d293emVyLmRldmVsb3BlckB3b3d6ZXIuY29tOjUwY2EzMmU1YTgzMjZjMGEzYzAwMDAwMQ==
+Authorization: Basic d2Vwb3cuZGV2ZWxvcGVyQHdlcG93LmNvbTo1MGNhMzJlNWE4MzI2YzBhM2MwMDAwMDE=
 ```
 
 # <a name="request-headers"></a>Request Headers
