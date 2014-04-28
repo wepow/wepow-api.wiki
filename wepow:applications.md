@@ -144,4 +144,5 @@ Sample request:
 #### Responses
 
 * 200: The new resource representation is returned.
-* 422: The input was invalid or the interview is not accepting new applications.
+* 400: The interview is not accepting new applications.
+* 422: The input was invalid.
