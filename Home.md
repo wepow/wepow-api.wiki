@@ -20,7 +20,7 @@
 ## Relations
 - [Data Types](/docs/Data-Types)
 - [Standard Relations](/docs/Standard-Relations)
-- Pagination Support
+- [Pagination Support](/docs/Pagination-Support)
 - [wepow:interview](/docs/wepow%3Ainterview)
 - [wepow:interviews](/docs/wepow%3Ainterviews)
 - [wepow:candidate](/docs/wepow%3Acandidate)
