@@ -127,6 +127,7 @@ A new [wepow:application](/docs/wepow%3Aapplication) can be created by sending t
 * candidate[first_name] : The first name of the candidate (or equivalent).
 * candidate[last_name] : The last name of the candidate (or equivalent).
 * candidate[external_id] : An ID that will be linked to the resulting application. Setting this field will allow clients to link applications to their own systems when the notifications arrive.
+* candidate[send_emails] : Boolean that controls whether the invitation is sent or not. Defaults to `true`. If you choose to not send the invitation, you must later provide the candidate with the [wepow:application:invitation-link](/docs/wepow%3Aapplication%3Ainvitation-link) relation to begin the interview. **This option is NOT available with bulk creation**.
 
 Only the email is required, although it is strongly recommended to include everything, as this will improve the candidate search function. If the candidate already exists, the new application will be sent to him / her. Otherwise, a new candidate will be created and the new application will be sent to him / her.
 
