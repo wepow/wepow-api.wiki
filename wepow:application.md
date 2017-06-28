@@ -110,6 +110,11 @@ The statuses have the following meanings:
       <td><a href='/docs/wepow%3Aapplication%3Ainvitation'>wepow:application:invitation</a></td>
       <td>The candidate's invitation representation for the application</td>
     </tr>
+
+    <tr>
+      <td><a href='/docs/wepow%3Aapplication%3Ainvitation'>wepow:application:invitation-link</a></td>
+      <td>The candidate's invitation link representation for the application</td>
+    </tr>
   </tbody>
 </table>
 
