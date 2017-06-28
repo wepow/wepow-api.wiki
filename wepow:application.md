@@ -30,43 +30,36 @@ The statuses have the following meanings:
       <td>String</td>
       <td>The identifier of the resource</td>
     </tr>
-
     <tr>
       <td>date_sent</td>
       <td>DateTime</td>
       <td>The date and time when the application was sent by the recruiter</td>
     </tr>
-
     <tr>
       <td>date_completed</td>
       <td>DateTime</td>
       <td>The date and time when the application was completed by the candidate</td>
     </tr>
-
     <tr>
       <td>date_updated</td>
       <td>DateTime</td>
       <td>The date and time of the last moment the state of this resource changed</td>
     </tr>
-
     <tr>
       <td>status</td>
       <td>String</td>
       <td>The status of the application — supported values: [new, sent, delivered, opened, started, in_progress, completed, expired]</td>
     </tr>
-
     <tr>
       <td>evaluation_status</td>
       <td>String</td>
       <td>The status of the application's evaluation — supported values: [approved, pending, dismissed]</td>
     </tr>
-
     <tr>
       <td>external_id</td>
       <td>String</td>
       <td>Use this field to track new applications and link them to a different system. This field can only be set upon creation, and cannot be edited</td>
     </tr>
-
   </tbody>
 </table>
 
@@ -85,32 +78,26 @@ The statuses have the following meanings:
       <td>self</td>
       <td>The resource full representation</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Ainterview'>wepow:interview</a></td>
       <td>The interview that this application belongs to</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Acandidate'>wepow:candidate</a></td>
       <td>The candidate that this application belongs to</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplication%3Aresponse'>wepow:application:response</a></td>
       <td>The link to the candidate's response in the WePow web app</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplication%3Astatus'>wepow:application:status</a></td>
       <td>The status representation of the application - only available if the status can be modified</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplication%3Ainvitation'>wepow:application:invitation</a></td>
       <td>The candidate's invitation representation for the application</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplication%3Ainvitation'>wepow:application:invitation-link</a></td>
       <td>The candidate's invitation link representation for the application</td>
