@@ -45,17 +45,14 @@ Collection resource consisting of [wepow:application](/docs/wepow:application) r
       <td><a href='/docs/wepow%3Aapplication'>wepow:application</a></td>
       <td>An array of application representations</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplication'>wepow:application</a></td>
       <td>Templated -- A link to a specific application</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplications%3Astatus'>wepow:applications:status</a></td>
       <td>Templated -- The status resource of several applications</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplications%3Ainvitation'>wepow:applications:invitation</a></td>
       <td>Templated -- The candidate invitation resource of several applications</td>
