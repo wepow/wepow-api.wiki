@@ -37,12 +37,10 @@ Collection resource consisting of [wepow:application](/docs/wepow:application) r
       <td>self</td>
       <td>The resource full representation</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Ainterview'>wepow:interview</a></td>
       <td>The interview that these applications belongs to</td>
     </tr>
-
     <tr>
       <td><a href='/docs/wepow%3Aapplication'>wepow:application</a></td>
       <td>An array of application representations</td>
