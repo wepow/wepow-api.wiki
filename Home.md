@@ -27,6 +27,7 @@
 - [wepow:application](/docs/wepow%3Aapplication)
 - [wepow:application:status](/docs/wepow%3Aapplication%3Astatus)
 - [wepow:application:invitation](/docs/wepow%3Aapplication%3Ainvitation)
+- [wepow:application:invitation-link](/docs/wepow%3Aapplication%3Ainvitation-link)
 - [wepow:application:response](/docs/wepow%3Aapplication%3Aresponse)
 - [wepow:applications](/docs/wepow%3Aapplications)
 - [wepow:applications:bulk](/docs/wepow%3Aapplications%3Abulk)
