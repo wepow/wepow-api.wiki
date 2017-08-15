@@ -28,6 +28,6 @@ Once an application is created, you may wish to trigger certain actions dependin
 
 There are a few caveats that are important to consider:
 
-* Notifications are sent within 5 minutes of the events happening, so there is a brief delay involved.
+* Notifications are sent within 5 minutes of the events occurring, so there is a brief delay involved.
 * If the callback URL returns a failure code (4xx or 5xx HTTP code), we will re-attempt delivery at exponentially increasing times. This is to ensure that temporary availability issues don't result in missing notifications.
 * Due to the above, it is possible to receive a notification that is no longer up to date. A simple solution is to keep a timestamp of the last accepted `date_updated` property of the resource, and silently ignore anything with a value lesser than the timestamp.
