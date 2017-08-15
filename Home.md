@@ -11,11 +11,9 @@
 - [Linked vs Embedded Relations](/docs/Exploring-the-API#linked-vs-embedded)
 
 ## [Common Tasks](/docs/Common-Tasks)
-- [Retrieving a candidate's applications](/docs/Common-Tasks#retrieving-candidate-applications)
-- [Resetting an application](/docs/Common-Tasks#resetting-application)
-- [Viewing a candidate's application](/docs/Common-Tasks#viewing-candidate-application)
 - [Sending an application](/docs/Common-Tasks#sending-application)
-- [Receiving notifications](/docs/Common-Tasks#receiving-notifications)
+- [Viewing a candidate's application](/docs/Common-Tasks#viewing-candidate-application)
+- [Receiving application status updates](/docs/Common-Tasks#receiving-application-status-updates)
 
 ## Relations
 - [Data Types](/docs/Data-Types)
