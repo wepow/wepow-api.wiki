@@ -22,6 +22,12 @@ In order to see a candidate's application, you must first navigate to the approp
 
 Once you are at the desired [wepow:application](/docs/wepow%3Aapplication), simply follow the relation [wepow:application:response](/docs/wepow%3Aapplication%3Aresponse), which can be opened as an iframe or as a stand-alone page.
 
-# <a name="receiving-notifications"></a>Receiving notifications
+# <a name="receiving-application-status-updates"></a>Receiving application status updates
 
-Documentation coming soon.
+Once an application is created, you may wish to trigger certain actions depending on the status changes it goes through. We provide a notification system that allows you to manage callbacks for these events through the [wepow:notifications](/docs/wepow%3Anotifications) relation, available at the root of the API. This relation contains all the registered [wepow:notification](/docs/wepow%3Anotification) callbacks, and can also be sent a POST request to create a new one.
+
+There are a few caveats that are important to consider:
+
+* Notifications are sent within 5 minutes of the events happening, so there is a brief delay involved.
+* If the callback URL returns a failure code (4xx or 5xx HTTP code), we will re-attempt delivery at exponentially increasing times. This is to ensure that temporary availability issues don't result in missing notifications.
+* Due to the above, it is possible to receive a notification that is no longer up to date. A simple solution is to keep a timestamp of the last accepted `date_updated` property of the resource, and silently ignore anything with a value lesser than the timestamp.
