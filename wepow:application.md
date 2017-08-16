@@ -88,7 +88,7 @@ The statuses have the following meanings:
     </tr>
     <tr>
       <td><a href='/docs/wepow%3Aapplication%3Aresponse'>wepow:application:response</a></td>
-      <td>The link to the candidate's response in the WePow web app</td>
+      <td>The link to the candidate's response in the Wepow web app</td>
     </tr>
     <tr>
       <td><a href='/docs/wepow%3Aapplication%3Astatus'>wepow:application:status</a></td>
