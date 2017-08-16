@@ -1,4 +1,4 @@
-Aside from the WePow-specific relations, you may find any of the [IANA registered link relations](http://www.iana.org/assignments/link-relations/link-relations.xml). For convenience, we have compiled a list of the most important relations in use by the API.
+Aside from the Wepow-specific relations, you may find any of the [IANA registered link relations](http://www.iana.org/assignments/link-relations/link-relations.xml). For convenience, we have compiled a list of the most important relations in use by the API.
 
 Note: This is not a comprehensive list.
 
