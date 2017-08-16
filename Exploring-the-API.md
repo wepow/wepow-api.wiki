@@ -1,13 +1,13 @@
 # <a name="authentication"></a>Authentication
 
-In order to authenticate requests, organizations (i.e. WePow accounts) can issue API keys that grant access to their data through the WePow. As the WePow API is stateless, every request should contain the Basic Auth HTTP header with the following credentials:
+In order to authenticate requests, organizations (i.e. Wepow accounts) can issue API keys that grant access to their data through the Wepow. As the Wepow API is stateless, every request should contain the Basic Auth HTTP header with the following credentials:
 
 ```
 username: organization_subdomain + "." + user_email
 password: api_key
 ```
 
-The organization subdomain is used as the identifier, and the user email is used to identify the user for which the requests are made on behalf of. This user email must be the one that the WePow account is linked to. The API key is the key that the organization should provide to the application that wants to consume the API.
+The organization subdomain is used as the identifier, and the user email is used to identify the user for which the requests are made on behalf of. This user email must be the one that the Wepow account is linked to. The API key is the key that the organization should provide to the application that wants to consume the API.
 
 For the sample credentials `wepow.developer@wepow.com:50ca32e5a8326c0a3c000001`, the resulting header would look as follows:
 
@@ -28,11 +28,11 @@ Content-Type: application/json
 
 For the moment, we are manually setting up test data for parties interested in developing against the API. Please [contact us](mailto:developer@wepow.com) to arrange this.
 
-The API key for the production environment should be configurable by an administrative user of a WePow organization, as they have the ability to create and manage the organization's keys.
+The API key for the production environment should be configurable by an administrative user of a Wepow organization, as they have the ability to create and manage the organization's keys.
 
 # <a name="hal-browser"></a>HAL Browser
 
-All WePow environments have a HAL Browser set-up in order to aid development and send requests to the API. The production-environment browser can be [found here](https://api.wepowapp.com/explorer/hal_browser.html), and the staging-environment browser can be [found here](https://api.wopow.co/explorer/hal_browser.html). Everything that can be done with the API can be done through this client, and all the documentation is linked through the `docs` links. Feel free to use this client as a baseline for your own implementation.
+All Wepow environments have a HAL Browser set-up in order to aid development and send requests to the API. The production-environment browser can be [found here](https://api.wepowapp.com/explorer/hal_browser.html), and the staging-environment browser can be [found here](https://api.wopow.co/explorer/hal_browser.html). Everything that can be done with the API can be done through this client, and all the documentation is linked through the `docs` links. Feel free to use this client as a baseline for your own implementation.
 
 ## <a name="linked-vs-embedded"></a>Linked vs Embedded Relations
 
