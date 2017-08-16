@@ -18,7 +18,3 @@ Feel free to use any of the following libraries, which cover most of the major l
 
 * [HAL Libraries](https://github.com/mikekelly/hal_specification/wiki/Libraries)
 * [URI Templates](http://code.google.com/p/uri-templates/wiki/Implementations)
-
-# <a name="debugging"></a>Debugging
-
-Comming soon.
