@@ -37,4 +37,3 @@
 ## [Developer Resources](/docs/Developer-Resources)
 - [Common Pitfalls](/docs/Developer-Resources#common-pitfalls)
 - [Libraries](/docs/Developer-Resources#libraries)
-- [Debugging](/docs/Developer-Resources#debugging)
