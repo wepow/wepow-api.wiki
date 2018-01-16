@@ -4,6 +4,7 @@
 - [HAL Media Type](/docs/Basic-Concepts#hal)
 
 ## [Exploring the API](/docs/Exploring-the-API)
+- [Root Endpoint](/docs/Exploring-the-API#root-endpoint)
 - [Authentication](/docs/Exploring-the-API#authentication)
 - [Request Headers](/docs/Exploring-the-API#request-headers)
 - [Getting an API key](/docs/Exploring-the-API#getting-api-key)
