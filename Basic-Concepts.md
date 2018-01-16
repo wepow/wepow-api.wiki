@@ -14,6 +14,6 @@ In short: URIs will always be provided to you by the service. They *can change*,
 
 # <a name="hal"></a>HAL Media Type
 
-The Wepow API serves the [JSON variant of HAL](http://stateless.co/hal_specification.html) (application/hal+json). Since JSON has no native semantics for linking, we have decided to use the HAL media type to extend it. At the time of this writing, HAL is in the [eight version of its draft](https://tools.ietf.org/html/draft-kelly-json-hal-08), against which we validate our responses.
+The Wepow API serves the [JSON variant of HAL](http://stateless.co/hal_specification.html) (application/hal+json). Since JSON has no native semantics for linking, we have decided to use the HAL media type to extend it. At the time of this writing, HAL is in the [eighth version of its draft](https://tools.ietf.org/html/draft-kelly-json-hal-08), against which we validate our responses.
 
 Links may be *templated*, which means they are a [URI Template (RFC6570)](http://tools.ietf.org/html/rfc6570) and must be processed before following them. There are plenty of libraries that make this straightforward, so be sure to look into the [Developer Resources](Developer-Resources) section.
