@@ -1,3 +1,7 @@
+# <a name="root-endpoint"></a>Root Endpoint
+
+The root URI is the entry-point for the Wepow API, and thus the only URI that you need to configure. The production-environment root URI is `https://api.wepowapp.com`, and the staging-environment root URI is `https://api.wopow.co`.
+
 # <a name="authentication"></a>Authentication
 
 In order to authenticate requests, organizations (i.e. Wepow accounts) can issue API keys that grant access to their data through the Wepow. As the Wepow API is stateless, every request should contain the Basic Auth HTTP header with the following credentials:
@@ -44,16 +48,11 @@ A linked relation will always point to the **full, current representation** of a
 
 ## Embedded Relations
 
-An embedded relations should always be considered a **partial representation** of a resource. Not all attributes may be included, and the representation might not be up-to-date. An embedded relation will always have a `self` link relation.
+An embedded relation can be considered a **cached representation** of a resource. An embedded relation will always have a `self` link relation, which can be followed to get the latest representation.
 
 ## Putting it Together
 
 When looking for a relation, the process is as follows:
 
 * Look for the relation in the embedded array.
-* If not found, look for the relation in the links array.
-* Populate the values found, lazy-load the rest.
-
-By lazy-loading, it should be understood to use the [Hypermedia Proxy Pattern](https://gist.github.com/steveklabnik/3172911), meaning that the fetching of the missing value (through the full representation, by following the relation link) should happen until it is required. This avoids unnecessary requests, and allows the server to optimize the responses dynamically. Note that although an embedded representation may not be up-to-date, they are safe to use. If the up-to-date representation is truly needed, follow the `self` link.
-
-It is strongly recommended to [watch Jon Moore's talk](http://vimeo.com/20781278) for a demonstration of this concept.
+* If not found, look for the relation in the links array, then follow it.
