@@ -89,6 +89,9 @@ Collection resource consisting of [wepow:interview](/docs/wepow%3Ainterview) res
     "wepow:interview": {
       "templated": true,
       "href": "/hypermedia/interviews{/id}"
+    },
+    "wepow:interviews:from-template": {
+      "href": "/hypermedia/interviews/from_template"
     }
   }
 }
