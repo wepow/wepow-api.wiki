@@ -46,7 +46,7 @@ Collection resource consisting of [wepow:interview](/docs/wepow%3Ainterview) res
       <td>Templated -- A link to a specific interview</td>
     </tr>
     <tr>
-      <td><a href='/docs/wepow%3ainterviews%3Afrom-template'>wepow:interviews:from-template</a></td>
+      <td><a href='/docs/wepow%3Ainterviews%3Afrom-template'>wepow:interviews:from-template</a></td>
       <td>Create a new interview from an existing interview template</td>
     </tr>
   </tbody>
