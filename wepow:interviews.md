@@ -93,3 +93,11 @@ Collection resource consisting of [wepow:interview](/docs/wepow%3Ainterview) res
   }
 }
 ```
+
+## Actions
+
+### GET
+
+#### Responses
+
+* 200: The resource representation is returned.
