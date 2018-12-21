@@ -1,3 +1,9 @@
+# wepow:interviews:from-template
+
+Create a new interview based from an existing interview template.
+
+## Actions
+
 ### POST from_template
 
 #### Parameters
